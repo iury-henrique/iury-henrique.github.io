@@ -735,10 +735,9 @@ button { font: inherit; color: inherit; }
 .socials a:hover { color: #ff8466; }
 
 /* ---------- Rodapé ---------- */
-.foot { background: #121418; color: #a3a8b3; padding: 26px max(5vw, 16px); font-size: 14px; }
-.foot-in { max-width: 1180px; margin-inline: auto; display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: center; justify-content: space-between; }
-.foot-brand { display: inline-flex; align-items: center; gap: 10px; color: #eceef1; font-weight: 500; }
-.foot-top { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; text-decoration: none; color: #eceef1; }
+.foot { background: #121418; color: #a3a8b3; padding: 18px max(5vw, 16px); font-size: 14px; }
+.foot-in { max-width: 1180px; margin-inline: auto; display: flex; justify-content: center; }
+.foot-top { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding-inline: 12px; text-decoration: none; color: #eceef1; font-weight: 500; }
 .foot-top:hover { color: #ff8466; }
 
 /* ---------- Telas pequenas ---------- */
