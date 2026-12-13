@@ -1,5 +1,5 @@
 import Icon from '../icons.jsx';
-import { about, facts, profile, quote } from '../data.js';
+import { about, profile } from '../data.js';
 
 export default function About() {
   return (
@@ -25,17 +25,6 @@ export default function About() {
               {p}
             </p>
           ))}
-          <blockquote className="quote">
-            <p>{quote}</p>
-          </blockquote>
-          <div className="facts">
-            {facts.map((f) => (
-              <div className="fact" key={f.label}>
-                <b>{f.value}</b>
-                <span>{f.label}</span>
-              </div>
-            ))}
-          </div>
         </div>
       </div>
     </section>

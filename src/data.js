@@ -36,15 +36,6 @@ export const about = [
   'Acredito que a tecnologia não substitui as pessoas: ela muda o papel delas. Quem antes passava o dia digitando passa a conferir, decidir e cuidar do que realmente importa.',
 ];
 
-export const quote =
-  'A melhor automação é aquela que ninguém percebe, mas de que todo mundo sentiria falta se parasse.';
-
-export const facts = [
-  { value: '8', label: 'certificações em IA, dados e visão computacional' },
-  { value: '5', label: 'etapas automatizadas no cadastro de processos jurídicos' },
-  { value: '5 dias', label: 'de imersão em problemas reais no Kaizendo da Vale' },
-];
-
 export const skills = [
   {
     icon: 'workflow',
@@ -93,43 +84,17 @@ export const featured = {
 // { title: 'Nome do projeto', text: 'O que ele faz e qual problema resolve.', tags: ['n8n', 'Python'], link: 'https://...' },
 export const projects = [];
 
-export const journey = [
-  {
-    icon: 'briefcase',
-    when: 'out 2026 – atual',
-    title: 'Engenheiro de Automação',
-    org: 'Eceiza Nunes Advogados Associados',
-    text: 'Elimino tarefas manuais que gastam tempo e mão de obra com fluxos automatizados e integração de sistemas.',
-  },
-  {
-    icon: 'spark',
-    when: 'nov 2026',
-    title: 'Semana da Qualidade da Vale',
-    org: 'Oxygeni HUB · Universidade Ceuma',
-    text: 'Palestra sobre Lean como sistema de gestão e roda de conversa sobre os benefícios, riscos e desafios da IA nas empresas.',
-  },
-  {
-    icon: 'spark',
-    when: '2026',
-    title: 'Kaizendo da Vale',
-    org: 'Oxygeni HUB · Vale',
-    text: 'Selecionado para cinco dias de imersão: problemas reais, pesquisa em campo, validação de ideias e desenvolvimento de um protótipo.',
-  },
-  {
-    icon: 'award',
-    when: 'jul 2026',
-    title: 'Machine Learning Dev',
-    org: 'TechX · Universidade Ceuma',
-    text: 'Automação com IA, modelos de machine learning, análise de dados com IA e visão computacional.',
-  },
-  {
-    icon: 'cap',
-    when: '2026 – atual',
-    title: 'Engenharia de Software',
-    org: 'Universidade Ceuma',
-    text: 'Graduação em andamento.',
-  },
-];
+// A trajetória fica na pasta content/journey (um arquivo .json por etapa).
+// Para adicionar uma etapa pelo próprio site, abra o portfólio com ?editar no fim do link.
+export const site = { repo: 'iury-henrique/iury-henrique.github.io', branch: 'main' };
+
+export const journeyTypes = {
+  trabalho: { label: 'Trabalho', icon: 'briefcase' },
+  formacao: { label: 'Formação', icon: 'cap' },
+  certificacao: { label: 'Certificação', icon: 'award' },
+  evento: { label: 'Evento', icon: 'spark' },
+  projeto: { label: 'Projeto', icon: 'workflow' },
+};
 
 export const certs = [
   { name: 'Machine Learning Dev', by: 'TechX · Universidade Ceuma' },

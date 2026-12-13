@@ -125,6 +125,13 @@ const paths = {
     </>
   ),
   up: <path d="M12 19V5M6 11l6-6 6 6" />,
+  pencil: (
+    <>
+      <path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16v4z" />
+      <path d="m13.5 6.5 4 4" />
+    </>
+  ),
+  trash: <path d="M4 7h16M9.5 7V4.5h5V7M6.5 7l1 13h9l1-13M10 11v5M14 11v5" />,
 };
 
 export default function Icon({ name, size = 20, className = '', ...rest }) {

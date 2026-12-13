@@ -14,6 +14,36 @@ export function useReducedMotion() {
   return reduced;
 }
 
+// Modo edição: abra o site com ?editar para ligar e ?editar=0 para desligar.
+// Fica salvo só neste navegador; visitantes não veem os botões de edição.
+const EDIT_KEY = 'portfolio-modo-edicao';
+
+export function useEditMode() {
+  const [on, setOn] = useState(() => {
+    const q = new URLSearchParams(window.location.search);
+    try {
+      if (q.has('editar')) {
+        const value = q.get('editar') !== '0';
+        if (value) localStorage.setItem(EDIT_KEY, '1');
+        else localStorage.removeItem(EDIT_KEY);
+        return value;
+      }
+      return localStorage.getItem(EDIT_KEY) === '1';
+    } catch {
+      return q.has('editar') && q.get('editar') !== '0';
+    }
+  });
+  const exit = () => {
+    try {
+      localStorage.removeItem(EDIT_KEY);
+    } catch {
+      /* sem armazenamento local */
+    }
+    setOn(false);
+  };
+  return [on, exit];
+}
+
 // Descobre em qual seção da página a pessoa está.
 export function useActiveSection(ids) {
   const [active, setActive] = useState(0);
